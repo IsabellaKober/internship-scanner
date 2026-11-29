@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-11-29T15:16:03+00:00",
- "raw": 6829,
- "kept": 36,
+ "generated_at": "2026-11-29T21:09:24+00:00",
+ "raw": 6767,
+ "kept": 34,
  "new": 0,
  "found_per_source": {
   "ashby": 2079,
   "lever": 457,
   "teamtailor": 442,
-  "greenhouse": 3296,
+  "greenhouse": 3297,
   "workable": 143,
   "amazonjobs": 54,
-  "workday": 9,
-  "adzuna": 349
+  "workday": 13,
+  "adzuna": 282
  },
  "kept_per_source": {
   "teamtailor": 2,
   "ashby": 1,
-  "adzuna": 35
+  "adzuna": 33
  },
  "rejected": {
-  "not an internship": 6242,
-  "role excluded": 148,
-  "contract": 119,
-  "location": 110,
-  "company not in a target sector": 66,
-  "role not in target functions": 44,
-  "duration 6 months": 24,
+  "not an internship": 6186,
+  "role excluded": 146,
+  "contract": 118,
+  "location": 113,
+  "company not in a target sector": 60,
+  "role not in target functions": 46,
+  "duration 6 months": 25,
   "company sector corporate": 17,
   "stage de fin d'etudes": 8,
   "not fully on-site": 5,
   "start ASAP": 2,
-  "start Mar 2027": 2,
   "long internship": 1,
   "final-year students only": 1,
   "start Jul 2027": 1,
-  "start Jan 2027": 1
+  "start Jan 2027": 1,
+  "start Mar 2027": 1
  },
  "sources": [
   {
@@ -67,7 +67,7 @@
    "source": "greenhouse",
    "companies_ok": 18,
    "failed": [],
-   "offers": 3296,
+   "offers": 3297,
    "state": "ok"
   },
   {
@@ -86,7 +86,7 @@
   },
   {
    "source": "workday",
-   "companies_ok": 2,
+   "companies_ok": 3,
    "failed": [
     {
      "company": "Sanofi",
@@ -94,7 +94,7 @@
     },
     {
      "company": "Ipsen",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ipsen.wd103.myworkdayjobs.com/wday/cxs/ipsen/Ipsen_Careers/jobs"
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ipsen.wd103.myworkdayjobs.com/wday/cxs/ipsen/Ipsen_Careers/job/Paris/Stagiaire-Stratgie-et-Transf"
     },
     {
      "company": "Novartis France",
@@ -109,19 +109,15 @@
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs"
     },
     {
-     "company": "GSK France",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs"
-    },
-    {
      "company": "Roche France",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs"
     },
     {
-     "company": "Johnson & Johnson France",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+     "company": "Bristol Myers Squibb France",
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs"
     }
    ],
-   "offers": 9,
+   "offers": 13,
    "state": "partial"
   },
   {
@@ -140,7 +136,7 @@
    "source": "adzuna",
    "companies_ok": 1,
    "failed": [],
-   "offers": 349,
+   "offers": 282,
    "state": "ok"
   }
  ],

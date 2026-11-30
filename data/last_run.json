@@ -1,34 +1,33 @@
 {
- "generated_at": "2026-11-29T21:09:24+00:00",
- "raw": 6767,
- "kept": 34,
- "new": 0,
+ "generated_at": "2026-11-30T18:42:18+00:00",
+ "raw": 6742,
+ "kept": 32,
+ "new": 1,
  "found_per_source": {
-  "ashby": 2079,
-  "lever": 457,
-  "teamtailor": 442,
-  "greenhouse": 3297,
-  "workable": 143,
-  "amazonjobs": 54,
-  "workday": 13,
-  "adzuna": 282
+  "ashby": 2084,
+  "lever": 460,
+  "teamtailor": 443,
+  "greenhouse": 3289,
+  "workable": 142,
+  "amazonjobs": 56,
+  "adzuna": 268
  },
  "kept_per_source": {
   "teamtailor": 2,
   "ashby": 1,
-  "adzuna": 33
+  "adzuna": 30
  },
  "rejected": {
-  "not an internship": 6186,
-  "role excluded": 146,
-  "contract": 118,
-  "location": 113,
-  "company not in a target sector": 60,
-  "role not in target functions": 46,
-  "duration 6 months": 25,
-  "company sector corporate": 17,
+  "not an internship": 6189,
+  "role excluded": 139,
+  "contract": 121,
+  "location": 102,
+  "company not in a target sector": 58,
+  "role not in target functions": 45,
+  "duration 6 months": 22,
+  "company sector corporate": 15,
   "stage de fin d'etudes": 8,
-  "not fully on-site": 5,
+  "not fully on-site": 3,
   "start ASAP": 2,
   "long internship": 1,
   "final-year students only": 1,
@@ -41,14 +40,14 @@
    "source": "ashby",
    "companies_ok": 27,
    "failed": [],
-   "offers": 2079,
+   "offers": 2084,
    "state": "ok"
   },
   {
    "source": "lever",
    "companies_ok": 11,
    "failed": [],
-   "offers": 457,
+   "offers": 460,
    "state": "ok"
   },
   {
@@ -60,33 +59,33 @@
      "error": "blocked by robots.txt"
     }
    ],
-   "offers": 442,
+   "offers": 443,
    "state": "partial"
   },
   {
    "source": "greenhouse",
    "companies_ok": 18,
    "failed": [],
-   "offers": 3297,
+   "offers": 3289,
    "state": "ok"
   },
   {
    "source": "workable",
    "companies_ok": 4,
    "failed": [],
-   "offers": 143,
+   "offers": 142,
    "state": "ok"
   },
   {
    "source": "amazonjobs",
    "companies_ok": 1,
    "failed": [],
-   "offers": 54,
+   "offers": 56,
    "state": "ok"
   },
   {
    "source": "workday",
-   "companies_ok": 3,
+   "companies_ok": 0,
    "failed": [
     {
      "company": "Sanofi",
@@ -94,7 +93,7 @@
     },
     {
      "company": "Ipsen",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ipsen.wd103.myworkdayjobs.com/wday/cxs/ipsen/Ipsen_Careers/job/Paris/Stagiaire-Stratgie-et-Transf"
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ipsen.wd103.myworkdayjobs.com/wday/cxs/ipsen/Ipsen_Careers/jobs"
     },
     {
      "company": "Novartis France",
@@ -105,20 +104,32 @@
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs"
     },
     {
+     "company": "MSD France",
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://msd.wd5.myworkdayjobs.com/wday/cxs/msd/SearchJobs/jobs"
+    },
+    {
      "company": "AstraZeneca France",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs"
+    },
+    {
+     "company": "GSK France",
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs"
     },
     {
      "company": "Roche France",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs"
     },
     {
+     "company": "Johnson & Johnson France",
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs"
+    },
+    {
      "company": "Bristol Myers Squibb France",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs"
     }
    ],
-   "offers": 13,
-   "state": "partial"
+   "offers": 0,
+   "state": "failed"
   },
   {
    "source": "francetravail",
@@ -136,7 +147,7 @@
    "source": "adzuna",
    "companies_ok": 1,
    "failed": [],
-   "offers": 282,
+   "offers": 268,
    "state": "ok"
   }
  ],

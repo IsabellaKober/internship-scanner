@@ -1,46 +1,46 @@
 {
- "generated_at": "2026-11-30T18:42:18+00:00",
- "raw": 6742,
- "kept": 32,
+ "generated_at": "2026-12-01T03:34:11+00:00",
+ "raw": 6734,
+ "kept": 34,
  "new": 1,
  "found_per_source": {
-  "ashby": 2084,
+  "ashby": 2087,
   "lever": 460,
-  "teamtailor": 443,
-  "greenhouse": 3289,
+  "teamtailor": 442,
+  "greenhouse": 3278,
   "workable": 142,
   "amazonjobs": 56,
-  "adzuna": 268
+  "adzuna": 269
  },
  "kept_per_source": {
   "teamtailor": 2,
   "ashby": 1,
-  "adzuna": 30
+  "adzuna": 32
  },
  "rejected": {
-  "not an internship": 6189,
-  "role excluded": 139,
-  "contract": 121,
-  "location": 102,
-  "company not in a target sector": 58,
-  "role not in target functions": 45,
+  "not an internship": 6180,
+  "role excluded": 136,
+  "contract": 120,
+  "location": 104,
+  "company not in a target sector": 60,
+  "role not in target functions": 44,
   "duration 6 months": 22,
-  "company sector corporate": 15,
+  "company sector corporate": 14,
   "stage de fin d'etudes": 8,
-  "not fully on-site": 3,
   "start ASAP": 2,
+  "not fully on-site": 2,
+  "start Jan 2027": 2,
+  "start Mar 2027": 2,
   "long internship": 1,
   "final-year students only": 1,
-  "start Jul 2027": 1,
-  "start Jan 2027": 1,
-  "start Mar 2027": 1
+  "start Jul 2027": 1
  },
  "sources": [
   {
    "source": "ashby",
    "companies_ok": 27,
    "failed": [],
-   "offers": 2084,
+   "offers": 2087,
    "state": "ok"
   },
   {
@@ -59,14 +59,14 @@
      "error": "blocked by robots.txt"
     }
    ],
-   "offers": 443,
+   "offers": 442,
    "state": "partial"
   },
   {
    "source": "greenhouse",
    "companies_ok": 18,
    "failed": [],
-   "offers": 3289,
+   "offers": 3278,
    "state": "ok"
   },
   {
@@ -147,7 +147,7 @@
    "source": "adzuna",
    "companies_ok": 1,
    "failed": [],
-   "offers": 268,
+   "offers": 269,
    "state": "ok"
   }
  ],

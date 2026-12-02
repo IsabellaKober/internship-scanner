@@ -1,53 +1,53 @@
 {
- "generated_at": "2026-12-01T03:34:11+00:00",
- "raw": 6734,
- "kept": 34,
- "new": 1,
+ "generated_at": "2026-12-02T01:37:41+00:00",
+ "raw": 6741,
+ "kept": 30,
+ "new": 2,
  "found_per_source": {
-  "ashby": 2087,
-  "lever": 460,
-  "teamtailor": 442,
-  "greenhouse": 3278,
-  "workable": 142,
-  "amazonjobs": 56,
-  "adzuna": 269
+  "ashby": 2095,
+  "lever": 457,
+  "teamtailor": 439,
+  "greenhouse": 3281,
+  "workable": 141,
+  "amazonjobs": 53,
+  "adzuna": 275
  },
  "kept_per_source": {
   "teamtailor": 2,
   "ashby": 1,
-  "adzuna": 32
+  "adzuna": 28
  },
  "rejected": {
-  "not an internship": 6180,
-  "role excluded": 136,
-  "contract": 120,
-  "location": 104,
+  "not an internship": 6209,
+  "role excluded": 128,
+  "contract": 115,
+  "location": 106,
   "company not in a target sector": 60,
-  "role not in target functions": 44,
+  "role not in target functions": 39,
   "duration 6 months": 22,
-  "company sector corporate": 14,
-  "stage de fin d'etudes": 8,
-  "start ASAP": 2,
+  "company sector corporate": 15,
+  "stage de fin d'etudes": 7,
   "not fully on-site": 2,
-  "start Jan 2027": 2,
   "start Mar 2027": 2,
   "long internship": 1,
   "final-year students only": 1,
-  "start Jul 2027": 1
+  "start Jul 2027": 1,
+  "start Jan 2027": 1,
+  "start ASAP": 1
  },
  "sources": [
   {
    "source": "ashby",
    "companies_ok": 27,
    "failed": [],
-   "offers": 2087,
+   "offers": 2095,
    "state": "ok"
   },
   {
    "source": "lever",
    "companies_ok": 11,
    "failed": [],
-   "offers": 460,
+   "offers": 457,
    "state": "ok"
   },
   {
@@ -59,28 +59,28 @@
      "error": "blocked by robots.txt"
     }
    ],
-   "offers": 442,
+   "offers": 439,
    "state": "partial"
   },
   {
    "source": "greenhouse",
    "companies_ok": 18,
    "failed": [],
-   "offers": 3278,
+   "offers": 3281,
    "state": "ok"
   },
   {
    "source": "workable",
    "companies_ok": 4,
    "failed": [],
-   "offers": 142,
+   "offers": 141,
    "state": "ok"
   },
   {
    "source": "amazonjobs",
    "companies_ok": 1,
    "failed": [],
-   "offers": 56,
+   "offers": 53,
    "state": "ok"
   },
   {
@@ -147,7 +147,7 @@
    "source": "adzuna",
    "companies_ok": 1,
    "failed": [],
-   "offers": 269,
+   "offers": 275,
    "state": "ok"
   }
  ],

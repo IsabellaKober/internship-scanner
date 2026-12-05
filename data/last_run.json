@@ -1,45 +1,45 @@
 {
- "generated_at": "2026-12-04T21:22:59+00:00",
- "raw": 6733,
- "kept": 29,
- "new": 0,
+ "generated_at": "2026-12-05T15:21:32+00:00",
+ "raw": 6765,
+ "kept": 28,
+ "new": 3,
  "found_per_source": {
-  "ashby": 2103,
+  "ashby": 2102,
   "lever": 459,
   "teamtailor": 416,
-  "greenhouse": 3301,
+  "greenhouse": 3302,
   "workable": 137,
   "amazonjobs": 56,
-  "adzuna": 261
+  "adzuna": 293
  },
  "kept_per_source": {
   "teamtailor": 2,
   "ashby": 1,
-  "adzuna": 28
+  "adzuna": 27
  },
  "rejected": {
-  "not an internship": 6192,
-  "role excluded": 139,
-  "location": 114,
-  "contract": 113,
-  "company not in a target sector": 56,
-  "role not in target functions": 35,
-  "duration 6 months": 22,
+  "not an internship": 6212,
+  "role excluded": 138,
+  "location": 113,
+  "contract": 112,
+  "company not in a target sector": 72,
+  "role not in target functions": 38,
+  "duration 6 months": 21,
   "company sector corporate": 12,
-  "stage de fin d'etudes": 7,
+  "stage de fin d'etudes": 6,
   "start Jan 2027": 3,
   "not fully on-site": 2,
   "final-year students only": 2,
   "start ASAP": 2,
-  "start Mar 2027": 2,
-  "long internship": 1
+  "long internship": 1,
+  "start Mar 2027": 1
  },
  "sources": [
   {
    "source": "ashby",
    "companies_ok": 27,
    "failed": [],
-   "offers": 2103,
+   "offers": 2102,
    "state": "ok"
   },
   {
@@ -65,7 +65,7 @@
    "source": "greenhouse",
    "companies_ok": 18,
    "failed": [],
-   "offers": 3301,
+   "offers": 3302,
    "state": "ok"
   },
   {
@@ -92,11 +92,11 @@
     },
     {
      "company": "Ipsen",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ipsen.wd103.myworkdayjobs.com/wday/cxs/ipsen/Ipsen_Careers/job/Paris/Stage-2027---CMC-Regulatory-"
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ipsen.wd103.myworkdayjobs.com/wday/cxs/ipsen/Ipsen_Careers/jobs"
     },
     {
      "company": "Novartis France",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/job/Schaftenau/Lehre-Chemieverf"
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs"
     },
     {
      "company": "Pfizer France",
@@ -104,7 +104,7 @@
     },
     {
      "company": "MSD France",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://msd.wd5.myworkdayjobs.com/wday/cxs/msd/SearchJobs/job/USA---Pennsylvania---North-Wales-Upper-Gwyn"
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://msd.wd5.myworkdayjobs.com/wday/cxs/msd/SearchJobs/jobs"
     },
     {
      "company": "AstraZeneca France",
@@ -146,7 +146,7 @@
    "source": "adzuna",
    "companies_ok": 1,
    "failed": [],
-   "offers": 261,
+   "offers": 293,
    "state": "ok"
   }
  ],

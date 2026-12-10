@@ -1,33 +1,34 @@
 {
- "generated_at": "2026-12-09T20:13:17+00:00",
- "raw": 6584,
- "kept": 32,
+ "generated_at": "2026-12-10T03:57:14+00:00",
+ "raw": 6604,
+ "kept": 37,
  "new": 3,
  "found_per_source": {
-  "ashby": 2085,
+  "ashby": 2083,
   "lever": 338,
   "teamtailor": 398,
-  "greenhouse": 3260,
+  "greenhouse": 3258,
   "workable": 146,
   "amazonjobs": 56,
-  "adzuna": 301
+  "workday": 9,
+  "adzuna": 316
  },
  "kept_per_source": {
   "teamtailor": 1,
   "ashby": 1,
-  "adzuna": 31
+  "adzuna": 36
  },
  "rejected": {
-  "not an internship": 6041,
-  "role excluded": 130,
+  "not an internship": 6036,
+  "role excluded": 131,
+  "location": 110,
   "contract": 104,
-  "location": 102,
-  "company not in a target sector": 81,
-  "role not in target functions": 43,
-  "duration 6 months": 20,
-  "company sector corporate": 12,
+  "company not in a target sector": 87,
+  "role not in target functions": 44,
+  "duration 6 months": 22,
+  "company sector corporate": 13,
   "stage de fin d'etudes": 7,
-  "start Jan 2027": 3,
+  "start Jan 2027": 4,
   "not fully on-site": 2,
   "final-year students only": 2,
   "start ASAP": 2,
@@ -39,7 +40,7 @@
    "source": "ashby",
    "companies_ok": 27,
    "failed": [],
-   "offers": 2085,
+   "offers": 2083,
    "state": "ok"
   },
   {
@@ -65,7 +66,7 @@
    "source": "greenhouse",
    "companies_ok": 18,
    "failed": [],
-   "offers": 3260,
+   "offers": 3258,
    "state": "ok"
   },
   {
@@ -84,7 +85,7 @@
   },
   {
    "source": "workday",
-   "companies_ok": 0,
+   "companies_ok": 1,
    "failed": [
     {
      "company": "Sanofi",
@@ -103,16 +104,12 @@
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs"
     },
     {
-     "company": "MSD France",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://msd.wd5.myworkdayjobs.com/wday/cxs/msd/SearchJobs/job/USA---Pennsylvania---North-Wales-Upper-Gwyn"
-    },
-    {
      "company": "AstraZeneca France",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/job/France---La-Defense/Stage---Ch"
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs"
     },
     {
      "company": "GSK France",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs"
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/job/France---Rueil-Malmaison/Stage-Gestionnaire"
     },
     {
      "company": "Roche France",
@@ -127,8 +124,8 @@
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs"
     }
    ],
-   "offers": 0,
-   "state": "failed"
+   "offers": 9,
+   "state": "partial"
   },
   {
    "source": "francetravail",
@@ -146,7 +143,7 @@
    "source": "adzuna",
    "companies_ok": 1,
    "failed": [],
-   "offers": 301,
+   "offers": 316,
    "state": "ok"
   }
  ],

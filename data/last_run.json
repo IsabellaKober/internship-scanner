@@ -1,52 +1,53 @@
 {
- "generated_at": "2026-12-11T06:24:39+00:00",
- "raw": 6543,
- "kept": 35,
- "new": 4,
+ "generated_at": "2026-12-11T23:00:35+00:00",
+ "raw": 6615,
+ "kept": 37,
+ "new": 3,
  "found_per_source": {
-  "ashby": 2087,
-  "lever": 330,
-  "teamtailor": 395,
-  "greenhouse": 3222,
-  "workable": 145,
+  "ashby": 2090,
+  "lever": 333,
+  "teamtailor": 401,
+  "greenhouse": 3263,
+  "workable": 144,
   "amazonjobs": 56,
-  "adzuna": 308
+  "workday": 13,
+  "adzuna": 315
  },
  "kept_per_source": {
   "teamtailor": 1,
   "ashby": 1,
-  "adzuna": 34
+  "adzuna": 38
  },
  "rejected": {
-  "not an internship": 5988,
-  "role excluded": 119,
-  "contract": 106,
-  "location": 100,
-  "company not in a target sector": 85,
-  "role not in target functions": 53,
+  "not an internship": 6040,
+  "role excluded": 123,
+  "contract": 108,
+  "location": 107,
+  "company not in a target sector": 88,
+  "role not in target functions": 55,
   "duration 6 months": 21,
-  "company sector corporate": 12,
+  "company sector corporate": 11,
   "stage de fin d'etudes": 7,
   "start Mar 2027": 5,
   "start Jan 2027": 4,
-  "not fully on-site": 2,
   "final-year students only": 2,
   "start ASAP": 2,
-  "long internship": 1
+  "long internship": 1,
+  "not fully on-site": 1
  },
  "sources": [
   {
    "source": "ashby",
    "companies_ok": 27,
    "failed": [],
-   "offers": 2087,
+   "offers": 2090,
    "state": "ok"
   },
   {
    "source": "lever",
    "companies_ok": 11,
    "failed": [],
-   "offers": 330,
+   "offers": 333,
    "state": "ok"
   },
   {
@@ -58,21 +59,21 @@
      "error": "blocked by robots.txt"
     }
    ],
-   "offers": 395,
+   "offers": 401,
    "state": "partial"
   },
   {
    "source": "greenhouse",
    "companies_ok": 18,
    "failed": [],
-   "offers": 3222,
+   "offers": 3263,
    "state": "ok"
   },
   {
    "source": "workable",
    "companies_ok": 4,
    "failed": [],
-   "offers": 145,
+   "offers": 144,
    "state": "ok"
   },
   {
@@ -84,7 +85,7 @@
   },
   {
    "source": "workday",
-   "companies_ok": 0,
+   "companies_ok": 2,
    "failed": [
     {
      "company": "Sanofi",
@@ -103,16 +104,8 @@
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs"
     },
     {
-     "company": "MSD France",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://msd.wd5.myworkdayjobs.com/wday/cxs/msd/SearchJobs/jobs"
-    },
-    {
      "company": "AstraZeneca France",
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://astrazeneca.wd3.myworkdayjobs.com/wday/cxs/astrazeneca/Careers/jobs"
-    },
-    {
-     "company": "GSK France",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://gsk.wd5.myworkdayjobs.com/wday/cxs/gsk/GSKCareers/jobs"
     },
     {
      "company": "Roche France",
@@ -127,8 +120,8 @@
      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs"
     }
    ],
-   "offers": 0,
-   "state": "failed"
+   "offers": 13,
+   "state": "partial"
   },
   {
    "source": "francetravail",
@@ -146,7 +139,7 @@
    "source": "adzuna",
    "companies_ok": 1,
    "failed": [],
-   "offers": 308,
+   "offers": 315,
    "state": "ok"
   }
  ],

@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-10T22:09:19+00:00",
- "raw": 6566,
- "kept": 41,
+ "generated_at": "2026-12-11T06:24:39+00:00",
+ "raw": 6543,
+ "kept": 35,
  "new": 4,
  "found_per_source": {
-  "ashby": 2088,
-  "lever": 329,
+  "ashby": 2087,
+  "lever": 330,
   "teamtailor": 395,
-  "greenhouse": 3223,
+  "greenhouse": 3222,
   "workable": 145,
   "amazonjobs": 56,
-  "adzuna": 330
+  "adzuna": 308
  },
  "kept_per_source": {
   "teamtailor": 1,
   "ashby": 1,
-  "adzuna": 43
+  "adzuna": 34
  },
  "rejected": {
-  "not an internship": 5991,
-  "role excluded": 121,
-  "contract": 105,
-  "location": 101,
-  "company not in a target sector": 91,
+  "not an internship": 5988,
+  "role excluded": 119,
+  "contract": 106,
+  "location": 100,
+  "company not in a target sector": 85,
   "role not in target functions": 53,
-  "duration 6 months": 25,
-  "company sector corporate": 11,
-  "stage de fin d'etudes": 6,
-  "start Jan 2027": 5,
+  "duration 6 months": 21,
+  "company sector corporate": 12,
+  "stage de fin d'etudes": 7,
   "start Mar 2027": 5,
+  "start Jan 2027": 4,
   "not fully on-site": 2,
   "final-year students only": 2,
   "start ASAP": 2,
@@ -39,14 +39,14 @@
    "source": "ashby",
    "companies_ok": 27,
    "failed": [],
-   "offers": 2088,
+   "offers": 2087,
    "state": "ok"
   },
   {
    "source": "lever",
    "companies_ok": 11,
    "failed": [],
-   "offers": 329,
+   "offers": 330,
    "state": "ok"
   },
   {
@@ -65,7 +65,7 @@
    "source": "greenhouse",
    "companies_ok": 18,
    "failed": [],
-   "offers": 3223,
+   "offers": 3222,
    "state": "ok"
   },
   {
@@ -96,15 +96,15 @@
     },
     {
      "company": "Novartis France",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/job/Paris-Headquarter-PHARMA/CH"
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs"
     },
     {
      "company": "Pfizer France",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/job/United-States---New-York---New-Yor"
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pfizer.wd1.myworkdayjobs.com/wday/cxs/pfizer/PfizerCareers/jobs"
     },
     {
      "company": "MSD France",
-     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://msd.wd5.myworkdayjobs.com/wday/cxs/msd/SearchJobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Futu"
+     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://msd.wd5.myworkdayjobs.com/wday/cxs/msd/SearchJobs/jobs"
     },
     {
      "company": "AstraZeneca France",
@@ -146,7 +146,7 @@
    "source": "adzuna",
    "companies_ok": 1,
    "failed": [],
-   "offers": 330,
+   "offers": 308,
    "state": "ok"
   }
  ],
